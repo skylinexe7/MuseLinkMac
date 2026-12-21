@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>MuseLinkMac</string>
+<key>CFBundleDisplayName</key><string>MuseLinkMac</string>
+<key>CFBundleIdentifier</key><string>com.skylinexe7.MuseLinkMac</string>
+<key>CFBundleVersion</key><string>1.2.0</string>
+<key>CFBundleShortVersionString</key><string>1.2.0</string>
+<key>CFBundleExecutable</key><string>MuseLinkMac</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSUIElement</key><false/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>en</string><string>zh-Hans</string></array>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>Verification</string><key>CFBundleURLSchemes</key><array><string>muselinkmac</string></array></dict></array>
+<key>NSAppleEventsUsageDescription</key><string>MuseLinkMac connects the desktop helper to your Mac after you grant permission.</string>
+</dict></plist>

@@ -1,0 +1,4422 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "About the author": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About the author"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于作者"
+          }
+        }
+      }
+    },
+    "Accessibility": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accessibility"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辅助功能"
+          }
+        }
+      }
+    },
+    "Add the controller's public key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add the controller's public key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加控制端公钥"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
+          }
+        }
+      }
+    },
+    "All services ready for": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All services ready for"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "三项持续就绪时间"
+          }
+        }
+      }
+    },
+    "All three services must be ready. Then export the Markdown and give it to your controller agent (for example Muse); it contains the commands needed to join and verify the connection.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All three services must be ready. Then export the Markdown and give it to your controller agent (for example Muse); it contains the commands needed to join and verify the connection."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale、SSH、agent-desktop 三项就绪后，导出 Markdown 并交给控制端 Agent（比如 Muse）。它包含入网、连接与验证所需的命令。"
+          }
+        }
+      }
+    },
+    "Ask your controller: “Send me your SSH public key.” Paste only its public key here. Its private key stays on the controller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask your controller: “Send me your SSH public key.” Paste only its public key here. Its private key stays on the controller."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直接问你的控制端：「把 SSH 公钥发我。」只把公钥粘贴到这里。私钥始终留在控制端。"
+          }
+        }
+      }
+    },
+    "Auth key saved in Keychain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auth key saved in Keychain."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "auth key 已存入系统钥匙串。"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一步"
+          }
+        }
+      }
+    },
+    "Before finishing: confirm IP/MagicDNS, Tailscale login startup, a saved auth key, an installed public key, and an awake/unlocked session. Remote controller verification is the final deployment step.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before finishing: confirm IP/MagicDNS, Tailscale login startup, a saved auth key, an installed public key, and an awake/unlocked session. Remote controller verification is the final deployment step."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成前请确认 IP／域名、Tailscale 开机自启、已保存的 auth key、已安装的公钥，以及常亮解锁状态。最后还需控制端执行远程验证。"
+          }
+        }
+      }
+    },
+    "CLI ready; verify desktop from controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLI ready; verify desktop from controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具已就绪；请从控制端验证桌面"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Cannot lock authorized_keys.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot lock authorized_keys."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法锁定 authorized_keys，请检查文件权限。"
+          }
+        }
+      }
+    },
+    "Changing this port only changes connection metadata. Configure macOS sshd separately before using a custom port.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changing this port only changes connection metadata. Configure macOS sshd separately before using a custom port."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此处仅修改连接信息中的端口。使用自定义端口前，请先单独配置 macOS sshd。"
+          }
+        }
+      }
+    },
+    "Check for updates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for updates"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检查更新"
+          }
+        }
+      }
+    },
+    "Check the SSH username and port (1–65535).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the SSH username and port (1–65535)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请检查 SSH 用户名和端口（1–65535）。"
+          }
+        }
+      }
+    },
+    "Check the Tailscale IP and full MagicDNS name.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the Tailscale IP and full MagicDNS name."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请检查 Tailscale IP 和完整的 MagicDNS 域名。"
+          }
+        }
+      }
+    },
+    "Choose your language": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose your language"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择界面语言"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空"
+          }
+        }
+      }
+    },
+    "Complete all checks before finishing.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete all checks before finishing."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请完成所有检查后再结束设置。"
+          }
+        }
+      }
+    },
+    "Complete the official installer, then open Tailscale and log in.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete the official installer, then open Tailscale and log in."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成官方安装程序，再打开 Tailscale 并登录。"
+          }
+        }
+      }
+    },
+    "Configure the Muse controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configure the Muse controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配置 Muse 控制端"
+          }
+        }
+      }
+    },
+    "Confirm network details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm network details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认网络信息"
+          }
+        }
+      }
+    },
+    "Confirm the IP and MagicDNS": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm the IP and MagicDNS"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请确认 IP 和 MagicDNS"
+          }
+        }
+      }
+    },
+    "Confirm this Mac's network details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm this Mac's network details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核对这台 Mac 的网络信息"
+          }
+        }
+      }
+    },
+    "Connect Tailscale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect Tailscale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接 Tailscale"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
+          }
+        }
+      }
+    },
+    "Connected for": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected for"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
+          }
+        }
+      }
+    },
+    "Connection command": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection command"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接命令"
+          }
+        }
+      }
+    },
+    "Connection file exported. Keep it private.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection file exported. Keep it private."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接文件已导出，请勿公开分享。"
+          }
+        }
+      }
+    },
+    "Connection info": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection info"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接信息"
+          }
+        }
+      }
+    },
+    "Connections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接"
+          }
+        }
+      }
+    },
+    "Contains your auth key. Save privately and send only to your controller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contains your auth key. Save privately and send only to your controller."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件包含 auth key，请妥善保存，仅发给你的控制端。"
+          }
+        }
+      }
+    },
+    "Continue setup later": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue setup later"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍后继续设置"
+          }
+        }
+      }
+    },
+    "Controller SSH public key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controller SSH public key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制端 SSH 公钥"
+          }
+        }
+      }
+    },
+    "Controller enrollment key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controller enrollment key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制端入网密钥"
+          }
+        }
+      }
+    },
+    "Copy command": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy command"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制连接命令"
+          }
+        }
+      }
+    },
+    "Could not keep the display awake.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not keep the display awake."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法启用屏幕常亮。"
+          }
+        }
+      }
+    },
+    "Create a free Tailscale account": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a free Tailscale account"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "免费注册 Tailscale 账户"
+          }
+        }
+      }
+    },
+    "Dashboard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仪表盘"
+          }
+        }
+      }
+    },
+    "Desktop verification failed. See Connections for output.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desktop verification failed. See Connections for output."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "桌面验证失败，请在「连接」页查看完整输出。"
+          }
+        }
+      }
+    },
+    "Desktop verification passed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desktop verification passed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "桌面验证通过。"
+          }
+        }
+      }
+    },
+    "Detected IP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detected IP"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到的 IP"
+          }
+        }
+      }
+    },
+    "Detected MagicDNS": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detected MagicDNS"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到的域名"
+          }
+        }
+      }
+    },
+    "Device name": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device name"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备名称"
+          }
+        }
+      }
+    },
+    "Direct or relay describes each active peer connection. No active peer means the route is not yet known. The confirmed IP and MagicDNS values are used in exports.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct or relay describes each active peer connection. No active peer means the route is not yet known. The confirmed IP and MagicDNS values are used in exports."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直连或中继是与每个在线对端之间的状态。没有活动对端时，路径尚未确定。导出使用你确认的 IP 和 MagicDNS。"
+          }
+        }
+      }
+    },
+    "Download verified Tailscale installer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download verified Tailscale installer"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载并校验 Tailscale 安装程序"
+          }
+        }
+      }
+    },
+    "Effective public configuration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effective public configuration"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前生效的公开配置与最近连接输出"
+          }
+        }
+      }
+    },
+    "Enable Remote Login": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable Remote Login"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启远程登录"
+          }
+        }
+      }
+    },
+    "Enable Remote Login and check port": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable Remote Login and check port"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启远程登录并检查端口"
+          }
+        }
+      }
+    },
+    "Enable disconnect notifications": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable disconnect notifications"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用断线通知"
+          }
+        }
+      }
+    },
+    "Enter a Tailscale IPv4 address in 100.64.0.0/10.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a Tailscale IPv4 address in 100.64.0.0/10."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请输入 100.64.0.0/10 网段的 Tailscale IPv4 地址。"
+          }
+        }
+      }
+    },
+    "Enter a device name on one line without backticks.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a device name on one line without backticks."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请输入一行设备名称，不要包含反引号。"
+          }
+        }
+      }
+    },
+    "Enter a valid key beginning with tskey-auth-.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a valid key beginning with tskey-auth-."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请输入以 tskey-auth- 开头的有效密钥。"
+          }
+        }
+      }
+    },
+    "Enter the full MagicDNS name ending in .ts.net.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the full MagicDNS name ending in .ts.net."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请输入以 .ts.net 结尾的完整 MagicDNS 域名。"
+          }
+        }
+      }
+    },
+    "Existing authorized_keys entries are preserved. A backup is saved before adding a key. Removing a key from this field does not revoke it; remove its line from authorized_keys to revoke access.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Existing authorized_keys entries are preserved. A backup is saved before adding a key. Removing a key from this field does not revoke it; remove its line from authorized_keys to revoke access."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留 authorized_keys 中已有内容，追加前会备份。清空此输入框不会撤销已添加的公钥；要撤销访问，请删除 authorized_keys 中对应的一行。"
+          }
+        }
+      }
+    },
+    "Export connection .md": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export connection .md"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出连接 .md"
+          }
+        }
+      }
+    },
+    "Export the connection Markdown and give it to your controller agent. Remote verification must be run from that machine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export the connection Markdown and give it to your controller agent. Remote verification must be run from that machine."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出连接 Markdown 并交给控制端 Agent。远程验证需要从控制端机器执行。"
+          }
+        }
+      }
+    },
+    "Exports include this auth key so your controller can join. Never publish the exported file. Replace expired keys here, then export again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exports include this auth key so your controller can join. Never publish the exported file. Replace expired keys here, then export again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出文件会包含此 auth key，供控制端入网。请勿公开分享；过期后在这里更换，再重新导出。"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败"
+          }
+        }
+      }
+    },
+    "Find it in the Tailscale menu or run tailscale ip -4.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find it in the Tailscale menu or run tailscale ip -4."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Tailscale 菜单查看，或在终端执行 tailscale ip -4。"
+          }
+        }
+      }
+    },
+    "Find the full device DNS name in the Tailscale admin console → Machines.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find the full device DNS name in the Tailscale admin console → Machines."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Tailscale 管理后台 → Machines 中查看完整设备 DNS 名称。"
+          }
+        }
+      }
+    },
+    "Finish setup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish setup"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成设置"
+          }
+        }
+      }
+    },
+    "Follow system": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Follow system"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
+          }
+        }
+      }
+    },
+    "ForAgent.md is missing from the app. Please reinstall MuseLinkMac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ForAgent.md is missing from the app. Please reinstall MuseLinkMac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 中缺少 ForAgent.md，请重新安装 MuseLinkMac。"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通用"
+          }
+        }
+      }
+    },
+    "Grant Accessibility and Screen Recording": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grant Accessibility and Screen Recording"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请授予辅助功能与屏幕录制权限"
+          }
+        }
+      }
+    },
+    "Grant desktop permissions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grant desktop permissions"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授予桌面访问权限"
+          }
+        }
+      }
+    },
+    "I enabled Tailscale Launch at Login": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I enabled Tailscale Launch at Login"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已开启 Tailscale 开机自启"
+          }
+        }
+      }
+    },
+    "I will keep this Mac awake and unlocked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I will keep this Mac awake and unlocked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我会保持这台 Mac 常亮并解锁"
+          }
+        }
+      }
+    },
+    "If SSH fails, check Remote Login, the allowed users, firewall rules, and the configured port. Custom ports must already be configured in sshd.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If SSH fails, check Remote Login, the allowed users, firewall rules, and the configured port. Custom ports must already be configured in sshd."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 失败时，请检查远程登录、允许登录的用户、防火墙规则及端口。自定义端口需先在 sshd 中配置。"
+          }
+        }
+      }
+    },
+    "In the Tailscale menu, enable Launch at Login. This is separate from MuseLinkMac's login setting.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the Tailscale menu, enable Launch at Login. This is separate from MuseLinkMac's login setting."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Tailscale 菜单中开启 Launch at Login（开机自启）。这与 MuseLinkMac 的开机自启分开设置。"
+          }
+        }
+      }
+    },
+    "Install Tailscale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Tailscale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请安装 Tailscale"
+          }
+        }
+      }
+    },
+    "Install agent-desktop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install agent-desktop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装 agent-desktop"
+          }
+        }
+      }
+    },
+    "Install agent-desktop v1.4.0 from its official GitHub Release. The native archive is selected for your Mac and verified with SHA-256. Its helper stays beside the CLI.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install agent-desktop v1.4.0 from its official GitHub Release. The native archive is selected for your Mac and verified with SHA-256. Its helper stays beside the CLI."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从官方 GitHub Release 安装 agent-desktop v1.4.0。App 按本机架构选择原生包并校验 SHA-256，辅助程序与 CLI 一起保存。"
+          }
+        }
+      }
+    },
+    "Install the official Tailscale client, then log in. No account yet? Create a free account.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install the official Tailscale client, then log in. No account yet? Create a free account."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装官方 Tailscale 客户端后登录。没有账户可以先免费注册。"
+          }
+        }
+      }
+    },
+    "Install verified agent-desktop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install verified agent-desktop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载校验并安装 agent-desktop"
+          }
+        }
+      }
+    },
+    "Installed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装"
+          }
+        }
+      }
+    },
+    "Interface language": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interface language"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "界面语言"
+          }
+        }
+      }
+    },
+    "Invalid SSH public key.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid SSH public key."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 公钥无效。"
+          }
+        }
+      }
+    },
+    "Keep display awake while App is running": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep display awake while App is running"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 运行时保持屏幕常亮"
+          }
+        }
+      }
+    },
+    "Keep this Mac available": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep this Mac available"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持这台 Mac 可用"
+          }
+        }
+      }
+    },
+    "Keep this Mac powered, its user session signed in and unlocked, and the display awake. Locking or logging out can stop desktop control.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep this Mac powered, its user session signed in and unlocked, and the display awake. Locking or logging out can stop desktop control."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持 Mac 接通电源、用户已登录且解锁，并保持屏幕常亮。锁屏或退出登录可能导致桌面控制停止。"
+          }
+        }
+      }
+    },
+    "Keeping awake does not unlock your Mac. Leave the user session unlocked for desktop control.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeping awake does not unlock your Mac. Leave the user session unlocked for desktop control."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕常亮不会解锁 Mac。远程桌面操作需要保持用户会话解锁。"
+          }
+        }
+      }
+    },
+    "Language changes immediately. You can change it again in Settings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language changes immediately. You can change it again in Settings."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言切换立即生效，之后也能在设置页修改。"
+          }
+        }
+      }
+    },
+    "Last checked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last checked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次检查"
+          }
+        }
+      }
+    },
+    "Last disconnected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last disconnected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次断开"
+          }
+        }
+      }
+    },
+    "Launch MuseLinkMac at login": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Launch MuseLinkMac at login"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录时启动 MuseLinkMac"
+          }
+        }
+      }
+    },
+    "Let's connect your Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let's connect your Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始连接你的 Mac"
+          }
+        }
+      }
+    },
+    "Local SSH handshake": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local SSH handshake"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机 SSH 握手耗时"
+          }
+        }
+      }
+    },
+    "Log in to Tailscale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log in to Tailscale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请登录 Tailscale"
+          }
+        }
+      }
+    },
+    "Log out": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log out"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出登录"
+          }
+        }
+      }
+    },
+    "Log out of Tailscale?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log out of Tailscale?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出 Tailscale 登录？"
+          }
+        }
+      }
+    },
+    "Logs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logs"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志"
+          }
+        }
+      }
+    },
+    "Logs contain tool status and verification output. Auth keys are redacted. Desktop test output is limited to its dedicated window.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logs contain tool status and verification output. Auth keys are redacted. Desktop test output is limited to its dedicated window."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志记录工具状态与验证输出，auth key 会被隐藏。桌面测试仅记录专用窗口的内容。"
+          }
+        }
+      }
+    },
+    "MuseLinkMac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MuseLinkMac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MuseLinkMac"
+          }
+        }
+      }
+    },
+    "MuseLinkMac manages this Mac as the controlled device. Bring your own controller agent on another machine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MuseLinkMac manages this Mac as the controlled device. Bring your own controller agent on another machine."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MuseLinkMac 是被控端管理器。你还需要另一台机器上的控制端 Agent。"
+          }
+        }
+      }
+    },
+    "Needs attention": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs attention"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要处理"
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络"
+          }
+        }
+      }
+    },
+    "Network details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络详情"
+          }
+        }
+      }
+    },
+    "Network details confirmed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network details confirmed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络信息已确认"
+          }
+        }
+      }
+    },
+    "Network details saved. No restart required.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network details saved. No restart required."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络信息已保存，无需重启。"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一步"
+          }
+        }
+      }
+    },
+    "Next step": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next step"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一步"
+          }
+        }
+      }
+    },
+    "No": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "否"
+          }
+        }
+      }
+    },
+    "No active peer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No active peer"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚无对端连接"
+          }
+        }
+      }
+    },
+    "No connection output yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connection output yet."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无连接输出。"
+          }
+        }
+      }
+    },
+    "No verification records yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No verification records yet."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无验证记录。"
+          }
+        }
+      }
+    },
+    "Not checked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未检查"
+          }
+        }
+      }
+    },
+    "Not connected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未连接"
+          }
+        }
+      }
+    },
+    "Not installed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not installed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未安装"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
+        }
+      }
+    },
+    "Official download failed. Check the network and retry.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Official download failed. Check the network and retry."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "官方下载失败，请检查网络后重试。"
+          }
+        }
+      }
+    },
+    "Offline": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "离线"
+          }
+        }
+      }
+    },
+    "Online": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在线"
+          }
+        }
+      }
+    },
+    "Only you can grant these macOS permissions. After granting, recheck; macOS may ask you to restart the affected App.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only you can grant these macOS permissions. After granting, recheck; macOS may ask you to restart the affected App."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些 macOS 权限必须由你本人开启。授权后重新检查；系统可能要求重启相关 App。"
+          }
+        }
+      }
+    },
+    "Open Accessibility settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Accessibility settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开辅助功能设置"
+          }
+        }
+      }
+    },
+    "Open Privacy & Security. Enable Accessibility and Screen Recording for MuseLinkMac. For remote SSH control, also add the agent-desktop binary if macOS lists or requires it. Permissions belong to the launching context; verify again from SSH.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Privacy & Security. Enable Accessibility and Screen Recording for MuseLinkMac. For remote SSH control, also add the agent-desktop binary if macOS lists or requires it. Permissions belong to the launching context; verify again from SSH."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开隐私与安全性，为 MuseLinkMac 授予辅助功能和屏幕录制权限。远程 SSH 控制时，若 macOS 列出或要求 agent-desktop，也要添加其二进制文件。权限与启动环境有关，请再次从 SSH 验证。"
+          }
+        }
+      }
+    },
+    "Open Screen Recording settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Screen Recording settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开屏幕录制设置"
+          }
+        }
+      }
+    },
+    "Open Sharing settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Sharing settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开共享设置"
+          }
+        }
+      }
+    },
+    "Open System Settings → General → Sharing → Remote Login. Turn it on and allow your macOS account. No key is needed in this step.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings → General → Sharing → Remote Login. Turn it on and allow your macOS account. No key is needed in this step."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置 → 通用 → 共享 → 远程登录。开启后允许当前 macOS 账户登录。此步骤无需提供密钥。"
+          }
+        }
+      }
+    },
+    "Open Tailscale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Tailscale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 Tailscale"
+          }
+        }
+      }
+    },
+    "Open Tailscale Keys": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Tailscale Keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 Tailscale 密钥后台"
+          }
+        }
+      }
+    },
+    "Open Tailscale and log in": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Tailscale and log in"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 Tailscale 并登录"
+          }
+        }
+      }
+    },
+    "Open main window": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open main window"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开主窗口"
+          }
+        }
+      }
+    },
+    "Open setup guide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open setup guide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开设置向导"
+          }
+        }
+      }
+    },
+    "Operation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作"
+          }
+        }
+      }
+    },
+    "Passed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过"
+          }
+        }
+      }
+    },
+    "Paste one SSH public key, never a private key.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste one SSH public key, never a private key."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请粘贴一行 SSH 公钥，绝不要粘贴私钥。"
+          }
+        }
+      }
+    },
+    "Paste one valid OpenSSH public key without options.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste one valid OpenSSH public key without options."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请粘贴一个不带附加选项的有效 OpenSSH 公钥。"
+          }
+        }
+      }
+    },
+    "Prepare your controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepare your controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "准备控制端入网密钥"
+          }
+        }
+      }
+    },
+    "Probe local SSH": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probe local SSH"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检查本机 SSH"
+          }
+        }
+      }
+    },
+    "Public key installed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Public key installed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公钥已安装"
+          }
+        }
+      }
+    },
+    "Public key required": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Public key required"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请添加控制端公钥"
+          }
+        }
+      }
+    },
+    "Quit MuseLinkMac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit MuseLinkMac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出 MuseLinkMac"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已就绪"
+          }
+        }
+      }
+    },
+    "Ready for your controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready for your controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已准备好连接控制端"
+          }
+        }
+      }
+    },
+    "Recheck": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recheck"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新检查"
+          }
+        }
+      }
+    },
+    "Reconnect": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重连"
+          }
+        }
+      }
+    },
+    "Reconnect Tailscale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect Tailscale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重连 Tailscale"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        }
+      }
+    },
+    "Release hosting is not configured yet. Update checks will be available after the repository is published.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release hosting is not configured yet. Update checks will be available after the repository is published."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未配置发布仓库，仓库发布后才能接入更新检查。"
+          }
+        }
+      }
+    },
+    "Remote access will stop until you log in again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote access will stop until you log in again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次登录前，远程访问将停止。"
+          }
+        }
+      }
+    },
+    "Result": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
+        }
+      }
+    },
+    "Reveal agent-desktop binary": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reveal agent-desktop binary"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在访达显示 agent-desktop"
+          }
+        }
+      }
+    },
+    "Review network details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review network details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核对网络信息"
+          }
+        }
+      }
+    },
+    "Route": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Route"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直连／中继"
+          }
+        }
+      }
+    },
+    "SHA-256 mismatch. Download discarded; do not run this file.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 mismatch. Download discarded; do not run this file."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 不匹配，下载已丢弃，请勿运行该文件。"
+          }
+        }
+      }
+    },
+    "SSH port": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH port"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 端口"
+          }
+        }
+      }
+    },
+    "SSH protocol probe (local)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH protocol probe (local)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 协议检查（本机）"
+          }
+        }
+      }
+    },
+    "SSH responds locally; verify from controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH responds locally; verify from controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机 SSH 有响应；请从控制端验证登录"
+          }
+        }
+      }
+    },
+    "SSH user": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH user"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 用户名"
+          }
+        }
+      }
+    },
+    "Save ForAgent.md": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save ForAgent.md"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存 ForAgent.md"
+          }
+        }
+      }
+    },
+    "Save SSH configuration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save SSH configuration"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存 SSH 配置"
+          }
+        }
+      }
+    },
+    "Save a valid Tailscale auth key before exporting.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save a valid Tailscale auth key before exporting."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先保存有效的 Tailscale auth key，再导出。"
+          }
+        }
+      }
+    },
+    "Save as Markdown": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as Markdown"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存为 Markdown"
+          }
+        }
+      }
+    },
+    "Save auth key to Keychain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save auth key to Keychain"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将 auth key 存入钥匙串"
+          }
+        }
+      }
+    },
+    "Save the controller's SSH public key before exporting.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the controller's SSH public key before exporting."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先保存控制端 SSH 公钥，再导出。"
+          }
+        }
+      }
+    },
+    "Save the file, then attach it in your conversation with Muse. After sending it, click Next to continue setting up this Mac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the file, then attach it in your conversation with Muse. After sending it, click Next to continue setting up this Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存文件后，在与 Muse 的对话中发送该文件。发送后，点击「下一步」继续配置这台 Mac。"
+          }
+        }
+      }
+    },
+    "Saved in Keychain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved in Keychain"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已存入钥匙串"
+          }
+        }
+      }
+    },
+    "Saved. App changes apply immediately; no restart required. Changing this port does not reconfigure macOS sshd.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved. App changes apply immediately; no restart required. Changing this port does not reconfigure macOS sshd."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存，App 配置立即生效，无需重启。修改端口不会更改 macOS sshd 配置。"
+          }
+        }
+      }
+    },
+    "Screen Recording": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕录制"
+          }
+        }
+      }
+    },
+    "Screen is locked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen is locked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕已锁定"
+          }
+        }
+      }
+    },
+    "Search logs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search logs"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索日志"
+          }
+        }
+      }
+    },
+    "Send ForAgent.md to Muse to configure the Muse controller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send ForAgent.md to Muse to configure the Muse controller."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把 ForAgent.md 发给 Muse，用于配置 Muse 控制端。"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Sort by": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort by"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排序方式"
+          }
+        }
+      }
+    },
+    "Source": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来源"
+          }
+        }
+      }
+    },
+    "Tailscale IP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale IP"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale IP"
+          }
+        }
+      }
+    },
+    "Tailscale admin console → Settings → Keys → Generate auth key. Choose Reusable and 90 days; revoke it in the console when no longer needed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale admin console → Settings → Keys → Generate auth key. Choose Reusable and 90 days; revoke it in the console when no longer needed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 后台 → Settings → Keys → Generate auth key。建议选择 Reusable（可重复使用）和 90 天；不用时在后台 revoke 撤销。"
+          }
+        }
+      }
+    },
+    "Tailscale disconnected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale disconnected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已断开"
+          }
+        }
+      }
+    },
+    "Tailscale → SSH → agent-desktop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale → SSH → agent-desktop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale → SSH → agent-desktop"
+          }
+        }
+      }
+    },
+    "The controller must join your tailnet and run SSH with its own private key. This Mac only checks local SSH responsiveness.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The controller must join your tailnet and run SSH with its own private key. This Mac only checks local SSH responsiveness."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制端需先加入你的 tailnet，再用它自己的私钥登录 SSH。本机检查仅验证 SSH 是否响应。"
+          }
+        }
+      }
+    },
+    "The desktop test reads a snapshot, clicks a dedicated test button, then verifies the counter in a new snapshot.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The desktop test reads a snapshot, clicks a dedicated test button, then verifies the counter in a new snapshot."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "桌面测试先读快照，再点击专用测试按钮，最后重新读取快照确认计数增加。"
+          }
+        }
+      }
+    },
+    "This Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这台 Mac"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间"
+          }
+        }
+      }
+    },
+    "Unexpected archive contents. Installation stopped.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unexpected archive contents. Installation stopped."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "压缩包内容异常，安装已停止。"
+          }
+        }
+      }
+    },
+    "Unsafe data directory. Choose a directory owned by your account.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsafe data directory. Choose a directory owned by your account."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据目录不符合要求，请选择由当前账户拥有的目录。"
+          }
+        }
+      }
+    },
+    "Use the current macOS account to install authorized_keys. Sign in as the intended user first.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the current macOS account to install authorized_keys. Sign in as the intended user first."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只能为当前 macOS 账户安装 authorized_keys，请先登录目标用户账户。"
+          }
+        }
+      }
+    },
+    "Use the macOS account that is running MuseLinkMac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the macOS account that is running MuseLinkMac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用当前运行 MuseLinkMac 的 macOS 账户。"
+          }
+        }
+      }
+    },
+    "User session is unlocked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "User session is unlocked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用户会话已解锁"
+          }
+        }
+      }
+    },
+    "Verification history": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verification history"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证完整记录"
+          }
+        }
+      }
+    },
+    "Verify desktop loop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify desktop loop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证桌面操作流程"
+          }
+        }
+      }
+    },
+    "Verify the connection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify the connection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证连接"
+          }
+        }
+      }
+    },
+    "We filled detected values when available. Check them in Tailscale, correct them if needed, then confirm. Your confirmed values are used in connection info and exports.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We filled detected values when available. Check them in Tailscale, correct them if needed, then confirm. Your confirmed values are used in connection info and exports."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已尽可能填入检测值。请在 Tailscale 中核对，必要时修改后确认。连接信息页和导出文件使用你确认的值。"
+          }
+        }
+      }
+    },
+    "Yes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "是"
+          }
+        }
+      }
+    },
+    "You're almost ready": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're almost ready"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将准备就绪"
+          }
+        }
+      }
+    },
+    "Your Mac. Connected to your agent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Mac. Connected to your agent."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让你的 Mac 与控制端 Agent 相连。"
+          }
+        }
+      }
+    },
+    "agent-desktop snapshot → click → snapshot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop snapshot → click → snapshot"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop 快照 → 点击 → 再快照"
+          }
+        }
+      }
+    },
+    "agent-desktop unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop 不可用"
+          }
+        }
+      }
+    },
+    "agent-desktop version check failed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop version check failed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agent-desktop 版本检查失败。"
+          }
+        }
+      }
+    },
+    "authorized_keys must be a regular file owned by your account, without extra links.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "authorized_keys must be a regular file owned by your account, without extra links."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "authorized_keys 必须是当前账户拥有的普通文件，且不能有额外硬链接。"
+          }
+        }
+      }
+    },
+    "Illustrated guide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illustrated guide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图文说明"
+          }
+        }
+      }
+    },
+    "Click an image to enlarge it. Use Actual size to read small labels.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click an image to enlarge it. Use Actual size to read small labels."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点击图片可放大；小字可切换到「原始大小」查看。"
+          }
+        }
+      }
+    },
+    "Enlarge image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlarge image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大图片"
+          }
+        }
+      }
+    },
+    "Send the controller guide to Muse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send the controller guide to Muse"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把控制端配置指南发给 Muse"
+          }
+        }
+      }
+    },
+    "Save ForAgent.md and send it as an attachment in your Muse conversation. Keep the SSH public key Muse returns for step 6.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save ForAgent.md and send it as an attachment in your Muse conversation. Keep the SSH public key Muse returns for step 6."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存 ForAgent.md 并作为附件发给 Muse。保留 Muse 返回的 SSH 公钥，在第 6 步使用。"
+          }
+        }
+      }
+    },
+    "1. Open the Tailscale key page": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Open the Tailscale key page"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. 打开 Tailscale 密钥页面"
+          }
+        }
+      }
+    },
+    "Open the Tailscale admin console → Settings → Keys, then choose Generate auth key.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open the Tailscale admin console → Settings → Keys, then choose Generate auth key."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 Tailscale 管理后台 → Settings → Keys，然后选择 Generate auth key。"
+          }
+        }
+      }
+    },
+    "2. Generate, copy, and save the auth key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Generate, copy, and save the auth key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. 生成、复制并保存 auth key"
+          }
+        }
+      }
+    },
+    "Choose Reusable and 90 days. Copy your new tskey-auth- key, paste it into the field above, then save it to Keychain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Reusable and 90 days. Copy your new tskey-auth- key, paste it into the field above, then save it to Keychain."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建议选择 Reusable（可重复使用）和 90 天。复制新生成的 tskey-auth- 密钥，粘贴到上方输入框并存入钥匙串。"
+          }
+        }
+      }
+    },
+    "Copy the SSH public key returned by Muse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the SSH public key returned by Muse"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制 Muse 返回的 SSH 公钥"
+          }
+        }
+      }
+    },
+    "Copy the full ssh-ed25519 or ssh-rsa public-key line from Muse. Paste it into Controller SSH public key above, then save the SSH configuration.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the full ssh-ed25519 or ssh-rsa public-key line from Muse. Paste it into Controller SSH public key above, then save the SSH configuration."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 Muse 的回复中复制完整的 ssh-ed25519 或 ssh-rsa 公钥行，粘贴到上方「控制端 SSH 公钥」，然后保存 SSH 配置。"
+          }
+        }
+      }
+    },
+    "1. Add the tools in Accessibility": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Add the tools in Accessibility"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. 在辅助功能中添加程序"
+          }
+        }
+      }
+    },
+    "Reveal agent-desktop in Finder. In Privacy & Security → Accessibility, use + to add agent-desktop and agent-desktop-macos-helper if required, and enable MuseLinkMac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reveal agent-desktop in Finder. In Privacy & Security → Accessibility, use + to add agent-desktop and agent-desktop-macos-helper if required, and enable MuseLinkMac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在访达中显示 agent-desktop。前往「隐私与安全性 → 辅助功能」，点「＋」添加 agent-desktop；若需要，也添加 agent-desktop-macos-helper，并开启 MuseLinkMac。"
+          }
+        }
+      }
+    },
+    "2. Enable Screen Recording": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Enable Screen Recording"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. 开启屏幕录制权限"
+          }
+        }
+      }
+    },
+    "In Privacy & Security → Screen Recording, add the same tools if required and enable MuseLinkMac. Reopen affected apps if prompted, then click Recheck. Verify the SSH launch context separately.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Privacy & Security → Screen Recording, add the same tools if required and enable MuseLinkMac. Reopen affected apps if prompted, then click Recheck. Verify the SSH launch context separately."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前往「隐私与安全性 → 屏幕录制」开启 MuseLinkMac；若 macOS 明确要求，再添加对应的 agent-desktop 程序。按系统提示重新打开 App，然后点击「重新检查」。SSH 启动环境需另行验证。"
+          }
+        }
+      }
+    },
+    "Send the connection file to Muse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send the connection file to Muse"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把连接文件发给 Muse"
+          }
+        }
+      }
+    },
+    "Export the connection Markdown and send it to Muse. In the illustrated Tailscale request, choose Always allow if you want Muse to join your network and connect.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export the connection Markdown and send it to Muse. In the illustrated Tailscale request, choose Always allow if you want Muse to join your network and connect."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出连接 Markdown 并发给 Muse。若希望 Muse 加入你的 Tailscale 网络并连接，在图示授权请求中选择「始终允许」。"
+          }
+        }
+      }
+    },
+    "Image size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图片大小"
+          }
+        }
+      }
+    },
+    "Fit to window": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fit to window"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适应窗口"
+          }
+        }
+      }
+    },
+    "Actual size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actual size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始大小"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Open System Settings → General → Sharing → Remote Login. Turn this on and allow your macOS account; this is the only switch required for an SSH connection.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings → General → Sharing → Remote Login. Turn this on and allow your macOS account; this is the only switch required for an SSH connection."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“系统设置 → 通用 → 共享 → 远程登录”，允许你的 macOS 账户；SSH 连接只必须打开这个开关。"
+          }
+        }
+      }
+    },
+    "Recommended for complete controller access: in the Remote Login details, enable sshd-keygen-wrapper under Full Disk Access. It is an Apple system component, not an extra app. This lets any SSH account read protected data such as Mail, Messages, and Safari; leave it off if you do not want that risk. It is optional and does not affect basic SSH connection.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommended for complete controller access: in the Remote Login details, enable sshd-keygen-wrapper under Full Disk Access. It is an Apple system component, not an extra app. This lets any SSH account read protected data such as Mail, Messages, and Safari; leave it off if you do not want that risk. It is optional and does not affect basic SSH connection."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需控制端完整访问，建议在“远程登录”详情中打开“完全磁盘访问”下的 sshd-keygen-wrapper。它是 Apple 系统组件，不是额外安装的 App。打开后任何可 SSH 登录的账号都能读取邮件、信息、Safari 等受保护数据；介意此风险可以关闭。它是可选项，不影响基本 SSH 连接。"
+          }
+        }
+      }
+    },
+    "If you leave it off, the controller can still connect but protected folders may be unavailable. You can change it later in System Settings → Privacy & Security → Full Disk Access.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you leave it off, the controller can still connect but protected folders may be unavailable. You can change it later in System Settings → Privacy & Security → Full Disk Access."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果关闭它，控制端仍可连接，但可能无法访问受保护文件夹。之后可在“系统设置 → 隐私与安全性 → 完全磁盘访问”中修改。"
+          }
+        }
+      }
+    },
+    "Automatic detection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic detection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动检测"
+          }
+        }
+      }
+    },
+    "Client form": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client form"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端形态"
+          }
+        }
+      }
+    },
+    "App Store / app bundle CLI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store / app bundle CLI"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store / App 包内 CLI"
+          }
+        }
+      }
+    },
+    "Not detected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not detected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到"
+          }
+        }
+      }
+    },
+    "PATH / standalone CLI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PATH / standalone CLI"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PATH / Standalone CLI"
+          }
+        }
+      }
+    },
+    "Detected IPv4": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detected IPv4"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到的 IPv4"
+          }
+        }
+      }
+    },
+    "No usable CLI found": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No usable CLI found"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有可用的 CLI"
+          }
+        }
+      }
+    },
+    "Install agent-desktop v1.4.0 from its official GitHub Release. MuseLinkMac uses one principal binary at a fixed path inside the App bundle when available; its helper stays beside the CLI. The same path is used for permission checks and upgrades.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install agent-desktop v1.4.0 from its official GitHub Release. MuseLinkMac uses one principal binary at a fixed path inside the App bundle when available; its helper stays beside the CLI. The same path is used for permission checks and upgrades."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从官方 GitHub Release 安装 agent-desktop v1.4.0。可用时 MuseLinkMac 会在 App 包内固定路径保留唯一正本，辅助程序与 CLI 放在一起；权限检测和升级始终使用同一路径。"
+          }
+        }
+      }
+    },
+    "Principal copy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principal copy"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正本"
+          }
+        }
+      }
+    },
+    "Copies found on this Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies found on this Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机发现的副本"
+          }
+        }
+      }
+    },
+    "No copies found yet; click Recheck.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No copies found yet; click Recheck."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂未发现副本；请点击“重新检测”。"
+          }
+        }
+      }
+    },
+    "Principal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principal"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正本"
+          }
+        }
+      }
+    },
+    "Duplicate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多余副本"
+          }
+        }
+      }
+    },
+    "Review and clean duplicate copies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review and clean duplicate copies"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检查并清理多余副本"
+          }
+        }
+      }
+    },
+    "Duplicate copies can create separate TCC permission entries. Clean them up, then grant permissions only to the principal path below.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate copies can create separate TCC permission entries. Clean them up, then grant permissions only to the principal path below."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多份副本会产生不同的 TCC 权限条目。请先清理，再只给下面的正本路径授权。"
+          }
+        }
+      }
+    },
+    "Open Privacy & Security. Enable Accessibility and Screen Recording for MuseLinkMac and the principal agent-desktop path shown in step 6 if macOS lists it. Do not authorize duplicate copies. Permissions belong to the launching context; verify again from SSH.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Privacy & Security. Enable Accessibility and Screen Recording for MuseLinkMac and the principal agent-desktop path shown in step 6 if macOS lists it. Do not authorize duplicate copies. Permissions belong to the launching context; verify again from SSH."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“隐私与安全性”，为 MuseLinkMac 开启辅助功能和屏幕录制；如果 macOS 列出第 6 步的 agent-desktop 正本路径，也只给它授权。不要给多余副本授权。权限属于启动环境，请再从 SSH 验证。"
+          }
+        }
+      }
+    },
+    "Reveal principal agent-desktop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reveal principal agent-desktop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Finder 中显示 agent-desktop 正本"
+          }
+        }
+      }
+    },
+    "Remove duplicate agent-desktop copies?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove duplicate agent-desktop copies?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除多余的 agent-desktop 副本？"
+          }
+        }
+      }
+    },
+    "Remove duplicates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove duplicates"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除多余副本"
+          }
+        }
+      }
+    },
+    "Removed duplicate agent-desktop copies. Keep only the principal path authorized.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed duplicate agent-desktop copies. Keep only the principal path authorized."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已删除多余的 agent-desktop 副本。请只给正本路径授权。"
+          }
+        }
+      }
+    },
+    "Only files named agent-desktop owned by your account will be removed. The principal copy is kept; other user files and permission settings are untouched.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only files named agent-desktop owned by your account will be removed. The principal copy is kept; other user files and permission settings are untouched."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只会删除由你的账户拥有、且文件名为 agent-desktop 的文件。正本会保留，其他用户文件和权限设置不会修改。"
+          }
+        }
+      }
+    },
+    "Tailscale installed but not logged in": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale installed but not logged in"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已安装但未登录"
+          }
+        }
+      }
+    },
+    "Tailscale installed but not running": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale installed but not running"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已安装但未运行"
+          }
+        }
+      }
+    },
+    "Tailscale connected but local data is unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale connected but local data is unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已连接但读取不到本机数据"
+          }
+        }
+      }
+    },
+    "Tailscale connected but IP is unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale connected but IP is unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已连接但读取不到 IP"
+          }
+        }
+      }
+    },
+    "Tailscale connected but MagicDNS is unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale connected but MagicDNS is unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已连接但读取不到 MagicDNS"
+          }
+        }
+      }
+    },
+    "Tailscale installed but its CLI could not be read; open Tailscale and enable CLI integration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale installed but its CLI could not be read; open Tailscale and enable CLI integration"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale 已安装但 CLI 读取失败；请打开 Tailscale 并启用 CLI integration"
+          }
+        }
+      }
+    },
+    "Tailscale is not installed; install the official client": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale is not installed; install the official client"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到 Tailscale；请安装官方客户端"
+          }
+        }
+      }
+    },
+    "If detection fails, first open Tailscale and log in; for Standalone enable CLI integration; for App Store allow its network extension. The fields above remain editable as a manual fallback. Click Recheck after fixing it—do not restart the wizard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If detection fails, first open Tailscale and log in; for Standalone enable CLI integration; for App Store allow its network extension. The fields above remain editable as a manual fallback. Click Recheck after fixing it—do not restart the wizard."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果检测失败，请先打开 Tailscale 并登录；Standalone 版启用 CLI integration；App Store 版批准网络扩展。上面的字段仍可手动填写作为兜底。修复后点击“重新检测”，不用重走向导。"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启动"
+          }
+        }
+      }
+    },
+    "Pause Muse controller access": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause Muse controller access"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂停 Muse 控制端接入"
+          }
+        }
+      }
+    },
+    "Resume Muse controller access": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume Muse controller access"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复 Muse 控制端接入"
+          }
+        }
+      }
+    },
+    "Stop controller connection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop controller connection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止控制端连接"
+          }
+        }
+      }
+    },
+    "Start controller connection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start controller connection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启动控制端连接"
+          }
+        }
+      }
+    },
+    "Connected to Muse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected to Muse"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接 Muse"
+          }
+        }
+      }
+    },
+    "Last activity": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last activity"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次活动"
+          }
+        }
+      }
+    },
+    "Controller access is paused": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controller access is paused"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制端连接已暂停"
+          }
+        }
+      }
+    },
+    "Waiting for controller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for controller"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待控制端连接"
+          }
+        }
+      }
+    },
+    "Waiting for the Muse controller to connect": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the Muse controller to connect"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待 Muse 控制端连接"
+          }
+        }
+      }
+    },
+    "Tailscale → SSH → MuseLinkMac → agent-desktop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale → SSH → MuseLinkMac → agent-desktop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale → SSH → MuseLinkMac → agent-desktop"
+          }
+        }
+      }
+    },
+    "Muse controller latency": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muse controller latency"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muse 控制端延迟"
+          }
+        }
+      }
+    },
+    "Controller latency": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controller latency"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制端延迟"
+          }
+        }
+      }
+    },
+    "No controller peer yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No controller peer yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未识别控制端节点"
+          }
+        }
+      }
+    },
+    "Tailscale ping round-trip time to the controller. The line breaks when the controller is inactive or unreachable.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale ping round-trip time to the controller. The line breaks when the controller is inactive or unreachable."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示到控制端的 Tailscale 往返延迟；控制端不活跃或不可达时曲线断开。"
+          }
+        }
+      }
+    },
+    "Activities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activities"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activity"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动"
+          }
+        }
+      }
+    },
+    "Search activities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search activities"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索活动"
+          }
+        }
+      }
+    },
+    "Log": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志"
+          }
+        }
+      }
+    },
+    "No activity yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No activity yet."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无活动记录。"
+          }
+        }
+      }
+    },
+    "items": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "items"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "条"
+          }
+        }
+      }
+    },
+    "Activity and logs are ordered together by time.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activity and logs are ordered together by time."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动和日志按时间混合排列。"
+          }
+        }
+      }
+    },
+    "Clear activity and logs?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear activity and logs?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除活动和日志？"
+          }
+        }
+      }
+    },
+    "This only clears the local activity history.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This only clears the local activity history."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此操作只清除本机活动历史记录。"
+          }
+        }
+      }
+    },
+    "Show in Dock and enable Cmd+Q": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Dock and enable Cmd+Q"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Dock 显示并启用 ⌘Q 退出"
+          }
+        }
+      }
+    },
+    "On shows a Dock icon and enables Command+Q. Off keeps MuseLinkMac in menu-bar-only mode; close the window to hide it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On shows a Dock icon and enables Command+Q. Off keeps MuseLinkMac in menu-bar-only mode; close the window to hide it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启后显示 Dock 图标并允许按 Command+Q 退出；关闭后仅保留菜单栏图标，关闭窗口可隐藏主界面。"
+          }
+        }
+      }
+    },
+    "Automation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动化"
+          }
+        }
+      }
+    },
+    "Open Privacy & Security and enable Accessibility and Screen Recording for MuseLinkMac only. MuseLinkMac is now the responsible process and launches agent-desktop itself; do not add agent-desktop or sshd-keygen-wrapper for this connection path. Automation status is also checked; macOS only presents that prompt when a feature actually needs to control another app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Privacy & Security and enable Accessibility and Screen Recording for MuseLinkMac only. MuseLinkMac is now the responsible process and launches agent-desktop itself; do not add agent-desktop or sshd-keygen-wrapper for this connection path. Automation status is also checked; macOS only presents that prompt when a feature actually needs to control another app."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“隐私与安全性”，只为 MuseLinkMac 开启“辅助功能”和“屏幕录制”。现在由 MuseLinkMac 负责启动 agent-desktop；此连接路径不要添加 agent-desktop 或 sshd-keygen-wrapper。应用也会检查“自动化”状态；只有功能确实需要控制其他应用时，macOS 才会显示授权提示。"
+          }
+        }
+      }
+    },
+    "Remote Login only opens SSH. MuseLinkMac now forwards desktop requests to its already-running App process, so this feature does not require Full Disk Access for sshd-keygen-wrapper.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote Login only opens SSH. MuseLinkMac now forwards desktop requests to its already-running App process, so this feature does not require Full Disk Access for sshd-keygen-wrapper."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远程登录只开启 SSH。现在 MuseLinkMac 会把桌面请求转发给已运行的 App 进程，因此此功能不需要为 sshd-keygen-wrapper 授予“完全磁盘访问”。"
+          }
+        }
+      }
+    },
+    "Leave sshd-keygen-wrapper out of Full Disk Access for this setup. Granting it would broaden access for SSH-launched programs and is unrelated to MuseLinkMac screenshots.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave sshd-keygen-wrapper out of Full Disk Access for this setup. Granting it would broaden access for SSH-launched programs and is unrelated to MuseLinkMac screenshots."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此配置无需将 sshd-keygen-wrapper 加入“完全磁盘访问”。授予它会扩大 SSH 启动程序的文件访问范围，与 MuseLinkMac 截图无关。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

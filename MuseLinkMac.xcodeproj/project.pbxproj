@@ -1,0 +1,111 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* AppKit.framework */; };
+		A00000000000000000000002 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* SwiftUI.framework */; };
+		A00000000000000000000003 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* Security.framework */; };
+		A00000000000000000000004 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* ServiceManagement.framework */; };
+		A00000000000000000000005 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* UserNotifications.framework */; };
+		A00000000000000000000006 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016 /* IOKit.framework */; };
+		A00000000000000000000007 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* Localizable.xcstrings */; };
+		A00000000000000000000008 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000018 /* Assets.xcassets */; };
+		A00000000000000000000009 /* XLogo.svg in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000019 /* XLogo.svg */; };
+		A0000000000000000000000A /* GitHubLogo.svg in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001A /* GitHubLogo.svg */; };
+		A0000000000000000000000B /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001B /* AppIcon.icns */; };
+		A0000000000000000000000C /* MenuBarIcon in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001D /* MenuBarIcon */; };
+		A0000000000000000000000E /* menubar-icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001E /* menubar-icon.png */; };
+		A00000000000000000000010 /* WizardImages in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002E /* WizardImages */; };
+		A00000000000000000000101 /* MuseLinkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000020 /* MuseLinkApp.swift */; };
+		A00000000000000000000102 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000021 /* AppModel.swift */; };
+		A00000000000000000000103 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000022 /* Models.swift */; };
+		A00000000000000000000104 /* Export.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000023 /* Export.swift */; };
+		A00000000000000000000105 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000024 /* Localization.swift */; };
+		A00000000000000000000106 /* DesktopVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025 /* DesktopVerifier.swift */; };
+		A00000000000000000000107 /* Installer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000026 /* Installer.swift */; };
+		A00000000000000000000108 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000027 /* Persistence.swift */; };
+		A00000000000000000000109 /* ProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000028 /* ProcessRunner.swift */; };
+		A0000000000000000000010A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000029 /* Components.swift */; };
+		A0000000000000000000010B /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002A /* MainView.swift */; };
+		A0000000000000000000010C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002B /* SettingsView.swift */; };
+		A0000000000000000000010D /* WizardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002C /* WizardView.swift */; };
+		A00000000000000000000111 /* AgentGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002F /* AgentGateway.swift */; };
+		A0000000000000000000000F /* ForAgent.md in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001F /* ForAgent.md */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		A00000000000000000000011 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		A00000000000000000000012 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		A00000000000000000000013 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		A00000000000000000000014 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		A00000000000000000000015 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		A00000000000000000000016 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		A00000000000000000000017 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = MuseLinkMac/Resources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MuseLinkMac/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000019 /* XLogo.svg */ = {isa = PBXFileReference; lastKnownFileType = image.svg; path = MuseLinkMac/Resources/XLogo.svg; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001A /* GitHubLogo.svg */ = {isa = PBXFileReference; lastKnownFileType = image.svg; path = MuseLinkMac/Resources/GitHubLogo.svg; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001B /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MuseLinkMac/Resources/AppIcon.icns; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001D /* MenuBarIcon */ = {isa = PBXFileReference; lastKnownFileType = folder; path = MuseLinkMac/Resources/MenuBarIcon; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001E /* menubar-icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MuseLinkMac/Resources/menubar-icon.png; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001C /* MuseLinkMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MuseLinkMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000020 /* MuseLinkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/App/MuseLinkApp.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000021 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/App/AppModel.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000022 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Core/Models.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000023 /* Export.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Core/Export.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000024 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Core/Localization.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000025 /* DesktopVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Services/DesktopVerifier.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000026 /* Installer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Services/Installer.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000027 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Services/Persistence.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000028 /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Services/ProcessRunner.swift; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000029 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Views/Components.swift; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002A /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Views/MainView.swift; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002C /* WizardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Views/WizardView.swift; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = MuseLinkMac/Resources/Info.plist; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000001F /* ForAgent.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ForAgent.md; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002E /* WizardImages */ = {isa = PBXFileReference; lastKnownFileType = folder; path = MuseLinkMac/Resources/WizardImages; sourceTree = SOURCE_ROOT; };
+		A0000000000000000000002F /* AgentGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseLinkMac/Services/AgentGateway.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000030 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A00000000000000000000006, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		A00000000000000000000040 /* Main group */ = {isa = PBXGroup; children = (A00000000000000000000041, A00000000000000000000042, A00000000000000000000043, A00000000000000000000044, A00000000000000000000045, ); sourceTree = "<group>"; };
+		A00000000000000000000041 /* MuseLinkMac */ = {isa = PBXGroup; path = MuseLinkMac; sourceTree = SOURCE_ROOT; children = (A00000000000000000000046, A00000000000000000000047, A00000000000000000000048, A00000000000000000000049, A0000000000000000000004A, ); };
+		A00000000000000000000042 /* Products */ = {isa = PBXGroup; children = (A0000000000000000000001C, ); name = Products; sourceTree = "<group>"; };
+		A00000000000000000000043 /* Frameworks */ = {isa = PBXGroup; children = (A00000000000000000000011, A00000000000000000000012, A00000000000000000000013, A00000000000000000000014, A00000000000000000000015, A00000000000000000000016, ); name = Frameworks; sourceTree = "<group>"; };
+		A00000000000000000000044 /* Resources */ = {isa = PBXGroup; children = (A00000000000000000000017, A00000000000000000000018, A00000000000000000000019, A0000000000000000000001A, A0000000000000000000001B, A0000000000000000000001D, A0000000000000000000001E, A0000000000000000000001F, A0000000000000000000002D, A0000000000000000000002E, ); name = Resources; sourceTree = "<group>"; };
+		A00000000000000000000045 /* Sources */ = {isa = PBXGroup; children = (A00000000000000000000020, A00000000000000000000021, A00000000000000000000022, A00000000000000000000023, A00000000000000000000024, A00000000000000000000025, A00000000000000000000026, A00000000000000000000027, A00000000000000000000028, A00000000000000000000029, A0000000000000000000002A, A0000000000000000000002B, A0000000000000000000002C, ); name = Sources; sourceTree = "<group>"; };
+		A00000000000000000000046 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (A00000000000000000000020, A00000000000000000000021, ); };
+		A00000000000000000000047 /* Core */ = {isa = PBXGroup; path = Core; sourceTree = "<group>"; children = (A00000000000000000000022, A00000000000000000000023, A00000000000000000000024, ); };
+		A00000000000000000000048 /* Services */ = {isa = PBXGroup; path = Services; sourceTree = "<group>"; children = (A00000000000000000000025, A00000000000000000000026, A00000000000000000000027, A00000000000000000000028, A0000000000000000000002F, ); };
+		A00000000000000000000049 /* Views */ = {isa = PBXGroup; path = Views; sourceTree = "<group>"; children = (A00000000000000000000029, A0000000000000000000002A, A0000000000000000000002B, A0000000000000000000002C, ); };
+		A0000000000000000000004A /* Resources folder */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (A00000000000000000000017, A00000000000000000000018, A00000000000000000000019, A0000000000000000000001A, A0000000000000000000001B, A0000000000000000000001D, A0000000000000000000001E, A0000000000000000000001F, A0000000000000000000002D, A0000000000000000000002E, ); };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		A00000000000000000000050 /* MuseLinkMac */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000063; buildPhases = (A00000000000000000000030, A00000000000000000000031, A00000000000000000000060, ); buildRules = (); dependencies = (); name = MuseLinkMac; productName = MuseLinkMac; productReference = A0000000000000000000001C; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000031 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000007, A00000000000000000000008, A00000000000000000000009, A0000000000000000000000A, A0000000000000000000000B, A0000000000000000000000C, A0000000000000000000000E, A0000000000000000000000F, A00000000000000000000010, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000060 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000101, A00000000000000000000102, A00000000000000000000103, A00000000000000000000104, A00000000000000000000105, A00000000000000000000106, A00000000000000000000107, A00000000000000000000108, A00000000000000000000109, A0000000000000000000010A, A0000000000000000000010B, A0000000000000000000010C, A0000000000000000000010D, A00000000000000000000111, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000070 /* Project debug */ = {isa = XCBuildConfiguration; buildSettings = {MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; }; name = Debug; };
+		A00000000000000000000071 /* Project release */ = {isa = XCBuildConfiguration; buildSettings = {MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; }; name = Release; };
+		A00000000000000000000072 /* Target debug */ = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.skylinexe7.MuseLinkMac; PRODUCT_NAME = MuseLinkMac; INFOPLIST_FILE = MuseLinkMac/Resources/Info.plist; GENERATE_INFOPLIST_FILE = NO; SWIFT_EMIT_LOC_STRINGS = NO; ENABLE_APP_SANDBOX = NO; CODE_SIGN_IDENTITY = ""; CODE_SIGNING_ALLOWED = NO; CODE_SIGNING_REQUIRED = NO; ARCHS = "x86_64 arm64"; VALID_ARCHS = "x86_64 arm64"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; SWIFT_VERSION = 5.0; MACOSX_DEPLOYMENT_TARGET = 13.0; }; name = Debug; };
+		A00000000000000000000073 /* Target release */ = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.skylinexe7.MuseLinkMac; PRODUCT_NAME = MuseLinkMac; INFOPLIST_FILE = MuseLinkMac/Resources/Info.plist; GENERATE_INFOPLIST_FILE = NO; SWIFT_EMIT_LOC_STRINGS = NO; ENABLE_APP_SANDBOX = NO; CODE_SIGN_IDENTITY = ""; CODE_SIGNING_ALLOWED = NO; CODE_SIGNING_REQUIRED = NO; ARCHS = "x86_64 arm64"; VALID_ARCHS = "x86_64 arm64"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; SWIFT_VERSION = 5.0; MACOSX_DEPLOYMENT_TARGET = 13.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		A00000000000000000000062 /* Project configs */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000070, A00000000000000000000071); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000063 /* Target configs */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000072, A00000000000000000000073); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCBuildConfiguration section */
+/* Begin PBXProject section */
+		A00000000000000000000080 /* Project */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; }; buildConfigurationList = A00000000000000000000062; compatibilityVersion = "Xcode 15.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, zh-Hans, Base, ); mainGroup = A00000000000000000000040; productRefGroup = A00000000000000000000042; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000050, ); };
+/* End PBXProject section */
+	};
+	rootObject = A00000000000000000000080 /* Project */;
+}

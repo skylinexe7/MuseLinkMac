@@ -1,0 +1,18 @@
+MuseLinkMac v1.2.0（macOS 13+，Apple Silicon / Intel 通用版）
+
+安装：
+1. 将 MuseLinkMac.app 拖入 /Applications（应用程序）。
+2. 从 /Applications 打开 App；首次打开若被 macOS 拦截，请在 Finder 中右键 App → 打开。
+3. 跟随设置向导完成 Tailscale、远程登录、控制端 SSH 公钥和桌面权限配置。
+4. 在 App 中导出连接 .md，并只通过可信渠道交给控制端 Muse。
+
+重要提示：
+- 本构建未使用 Developer ID 签名，也未使用 ad-hoc signing；没有 Apple notarization。
+- App 不预置 agent-desktop。向导会下载并校验官方 agent-desktop v1.4.0。
+- 只给 MuseLinkMac 授予辅助功能和屏幕录制权限；不要将 sshd-keygen-wrapper 或 SSH 启动的裸 agent-desktop 当作新通道授权对象。
+- 被控 Mac 需要保持开机、用户登录且会话解锁；保持显示器唤醒不能绕过锁屏。
+- 导出的连接 Markdown 含 Tailscale auth key，绝不能提交到公开仓库或发给不可信对象。
+
+校验：
+在本目录运行：
+  shasum -a 256 -c SHA256SUMS.txt
